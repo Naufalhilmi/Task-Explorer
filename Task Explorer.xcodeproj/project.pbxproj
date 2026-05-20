@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		71164E362FBD879000F1BFB2 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 71164E352FBD878400F1BFB2 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		71DF25D92FBD4FBE00D99093 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,13 +28,14 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		71164E352FBD878400F1BFB2 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		71DF25C22FBD4FBD00D99093 /* Task Explorer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Task Explorer.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		71DF25D82FBD4FBE00D99093 /* Task ExplorerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Task ExplorerTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		71DF25E22FBD4FBE00D99093 /* Task ExplorerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Task ExplorerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		71DF25EA2FBD4FBE00D99093 /* Exceptions for "Task Explorer" folder in "Task Explorer" target */ = {
+		71DF26FD2FBD644000D99093 /* Exceptions for "Task Explorer" folder in "Task Explorer" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
@@ -43,7 +48,7 @@
 		71DF25C42FBD4FBD00D99093 /* Task Explorer */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				71DF25EA2FBD4FBE00D99093 /* Exceptions for "Task Explorer" folder in "Task Explorer" target */,
+				71DF26FD2FBD644000D99093 /* Exceptions for "Task Explorer" folder in "Task Explorer" target */,
 			);
 			path = "Task Explorer";
 			sourceTree = "<group>";
@@ -51,11 +56,6 @@
 		71DF25DB2FBD4FBE00D99093 /* Task ExplorerTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "Task ExplorerTests";
-			sourceTree = "<group>";
-		};
-		71DF25E52FBD4FBE00D99093 /* Task ExplorerUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Task ExplorerUITests";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -88,9 +88,9 @@
 		71DF25B92FBD4FBD00D99093 = {
 			isa = PBXGroup;
 			children = (
+				71164E352FBD878400F1BFB2 /* README.md */,
 				71DF25C42FBD4FBD00D99093 /* Task Explorer */,
 				71DF25DB2FBD4FBE00D99093 /* Task ExplorerTests */,
-				71DF25E52FBD4FBE00D99093 /* Task ExplorerUITests */,
 				71DF25C32FBD4FBD00D99093 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -166,9 +166,6 @@
 			dependencies = (
 				71DF25E42FBD4FBE00D99093 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				71DF25E52FBD4FBE00D99093 /* Task ExplorerUITests */,
-			);
 			name = "Task ExplorerUITests";
 			packageProductDependencies = (
 			);
@@ -225,6 +222,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				71164E362FBD879000F1BFB2 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -294,7 +292,6 @@
 				INFOPLIST_FILE = "Task Explorer/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -326,7 +323,6 @@
 				INFOPLIST_FILE = "Task Explorer/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
